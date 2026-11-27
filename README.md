@@ -125,3 +125,15 @@ In enterprise environments, Windows Security logs are forwarded directly into SI
 
 * Upgrade host laptop RAM to support concurrent Windows Server, Domain Controller, and SIEM virtual machines.
 * Expand log analysis to **Sysmon** (`Event ID 1` Process Creation, `Event ID 3` Network Connection) and **Scheduled Task** persistence (`Event ID 4698` / MITRE ATT&CK `T1053.005`).
+
+---
+
+# 8. Lab Evidence 
+
+<img width="940" height="488" alt="image" src="https://github.com/user-attachments/assets/1a87e902-83a6-4ca0-930c-3b635b8622fb" />
+<img width="2752" height="1460" alt="Gemini_Generated_Image_m4pkn1m4pkn1m4pk" src="https://github.com/user-attachments/assets/bd233bf4-84fa-4f54-b2e7-
+ 8fb1e8722a27" />
+ <img width="2752" height="1536" alt="Gemini_Generated_Image_m4pkn1m4pkn1m4pk (2)" src="https://github.com/user-attachments/assets/a5d2112b-22bc-48d7-9de8-e16d4eaae67a" />
+<img width="2752" height="1536" alt="Gemini_Generated_Image_m4pkn1m4pkn1m4pk (1)" src="https://github.com/user-attachments/assets/4c044c2a-64ca-41f2-a8e9-a89025ac314c" />
+
+
